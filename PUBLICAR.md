@@ -20,6 +20,13 @@ Desde la web: «Acceso administrador». No hay que volver a publicar. El adminis
 voleibol y baloncesto. Los marcadores que están en `CFG.matches` (campo `sc`) son la base; lo que el
 administrador cambia en la web los reemplaza, y «Volver al original» en un partido los restaura.
 
+## Lo que puede hacer el administrador (desde la web, sin volver a publicar)
+
+- **Puntaje de cada torneo:** pestaña Desempates → «Puntaje del torneo» (ganar, empatar, perder jugando, perder por W.O.). Las tablas se recalculan; «Volver al original» restaura el del reglamento.
+- **Fecha, hora y lugar de cada partido:** en Resultados, «Editar» o «Cargar resultado» → bloque «Programación del partido». Las semifinales y la final se programan en la pestaña Fase final con «Programar fecha, hora y lugar».
+- **Tarjetas rojas:** pestaña Estadísticas → «Tarjetas rojas» (equipo, jugador, partido y observación opcionales). Se ven en Estadísticas, en el partido y en el detalle del equipo.
+- **Semifinales ocultas:** hasta que todos los partidos de la fase de grupos tengan resultado, el público solo ve los cruces (1.º A vs 2.º B…). Al cargar el último resultado aparecen los equipos solos.
+
 ## Volver a publicar
 
 Solo si cambias el diseño, el calendario o los equipos (`public/*.html`).
